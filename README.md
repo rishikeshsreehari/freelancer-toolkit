@@ -19,6 +19,7 @@ Here are some useful tools for freelancers:
 - [Dillinger](https://dillinger.io/): Edit Markdown files with live preview.
 - [Invoice Generator](https://invoice-generator.com/): Quickly create and download professional invoices.
 - [Docuseal](https://www.docuseal.co/): Document signing platform (free tier limited to $10/month, open source and self-hosted version available).
+- [FORM / FIGURE](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/?utm_source=github&utm_medium=referral&utm_campaign=freelancer_toolkit): Free browser-based Norwegian quote builder for freelancers, with scope, rates, discounts, VAT and HTML/print export. No signup required; optional paid offline pack (maker submission).
 ---
 ## Jobs
 Looking for freelance opportunities? Check out these platforms:
