@@ -28,6 +28,7 @@ Looking for freelance opportunities? Check out these platforms:
 ---
 ## Resources
 Helpful articles and guides for freelancers:
+- [Digital Products vs Freelance Services](https://aimakemoney.io/blog/digital-products-vs-freelance-services): Compare a spreadsheet download with a custom setup after fees and buyer support time.
 - [How to Start Your Freelancing Career](https://saurabhgarg.com/how-to-start-your-freelancing-career-in-2023/): Comprehensive guide on beginning your freelance journey.
 ---
 ## Contributing
